@@ -1,0 +1,6 @@
+.vscode/
+aes
+input.*
+key.*
+output.*
+cipher*
